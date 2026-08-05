@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply min-h-screen antialiased; color: #F5F5F5; background-color: #111111; background-image: radial-gradient(circle at 12% 12%, rgba(177,18,38,.24), transparent 30rem), radial-gradient(circle at 88% 80%, rgba(212,175,55,.10), transparent 28rem); }
+  input { @apply outline-none; }
+}
+@layer components {
+  .card { @apply rounded-2xl border p-6 shadow-2xl shadow-black/30 backdrop-blur-xl; border-color: rgba(212,175,55,.24); background-color: rgba(31,31,31,.82); }
+  .field { @apply mt-1 w-full rounded-lg border px-3 py-2.5 placeholder:text-stone-500 transition focus:ring-2; border-color: rgba(245,245,245,.18); background-color: rgba(17,17,17,.65); color: #F5F5F5; }
+  .field:focus { border-color: #D4AF37; background-color: #111111; --tw-ring-color: rgba(212,175,55,.22); }
+  .btn { @apply inline-flex items-center justify-center rounded-lg px-4 py-2.5 font-semibold transition disabled:cursor-not-allowed disabled:opacity-60; }
+  .btn-primary { @apply btn text-white shadow-lg shadow-black/30; background-color: #B11226; }
+  .btn-primary:hover { background-color: #8f0e1e; }
+  .btn-secondary { @apply btn border text-stone-100; border-color: rgba(212,175,55,.35); background-color: rgba(31,31,31,.8); }
+  .btn-secondary:hover { background-color: #292929; }
+}

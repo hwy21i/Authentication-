@@ -1,0 +1,1 @@
+export default function AuthCard({ title, subtitle, children }) { return <div className="mx-auto w-full max-w-md py-12 sm:py-20"><div className="card"><h1 className="text-2xl font-bold">{title}</h1>{subtitle && <p className="mt-2 text-sm text-slate-300">{subtitle}</p>}<div className="mt-6">{children}</div></div></div>; }
